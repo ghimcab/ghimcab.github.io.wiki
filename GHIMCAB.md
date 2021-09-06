@@ -1,1 +1,0 @@
-GHIMCAB là tổng hợp nhiều dịch vụ trực tuyến
